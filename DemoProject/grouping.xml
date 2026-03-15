@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Grouping">
+ <parameter name="browser" value="chrome"/>
+  <test thread-count="5" name="RegressionTest">
+  
+  <!--<test name="RegressionTest">-->
+    
+        <groups><run><include name="regression"/></run></groups>
+    <classes>
+      <class name="testscript.LoginTest">
+      <methods>
+      <include name="verifyTheUserIsAbleToLoginWithValidCredentials"></include>
+       <include name="invalidUsernameAndValidPassword"></include>
+      </methods>
+      </class>
+      
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
+
+
+<!--ssssnew project,grocessory application,xml ozhich baki ellam cheyanm,login test cae anu cheyende,manage rows,more info,
+new button,manage news page class and test calss create cheyanam-->

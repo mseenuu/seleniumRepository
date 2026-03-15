@@ -1,0 +1,8 @@
+testscript\LoginTest.class
+utilities\FileUploadUtilities.class
+utilities\FakerUtility.class
+testscript\Base.class
+utilities\ExcelUtility.class
+utilities\WaitUtility.class
+utilities\PageUtility.class
+retry\Retry.class
